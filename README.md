@@ -4,4 +4,4 @@ Intelligent powers-of-two rebinning of maps, with weighting, masking, and sensib
 
 ## Documentation
 
-* <docs/multibin.org>
+* [docs/multibin.org](docs/multibin.org)
